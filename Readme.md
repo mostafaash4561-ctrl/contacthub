@@ -2,7 +2,7 @@
 
 A small, dependency-light contact manager that runs entirely in the browser. Add, edit, search and organise contacts, star your favorites and keep emergency numbers one tap away. Everything is stored in `localStorage`, so there is no backend to set up.
 
-**Live demo:** https://contacthub-route.vercel.app/
+**Live demo:** https://contacthub-contact-manager-iota.vercel.app/
 
 ## Features
 
